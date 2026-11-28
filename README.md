@@ -3,7 +3,7 @@
 **Data Science & AI undergraduate at IIIT Dharwad (B.Tech, 2027)**, focused on deep learning, computer vision and NLP, and on taking models all the way from training to a working app.
 
 🔍 **Currently looking for:** Data Science / ML / AI engineering internships (remote or Hyderabad)  
-📫 **Reach me:** gurusaiharsha30@gmail.com
+📫 **Reach me:** gurusaiharsha30@gmail.com · [LinkedIn](https://www.linkedin.com/in/guru-sai-harsha-akula-52151b2a1)
 
 ---
 
