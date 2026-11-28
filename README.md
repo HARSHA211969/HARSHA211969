@@ -10,7 +10,8 @@
 ## 🚀 Featured Projects
 
 ### 🖼️ [AI Image Authenticity Detector](https://github.com/HARSHA211969/Fake-Image-Detector)
-Full-stack web app that classifies images as **real or AI-generated**.
+Full-stack web app that classifies images as **real or AI-generated**.  
+🌐 **[Try the live demo →](https://fake-image-detector-six.vercel.app)**
 - Fine-tuned an ImageNet-pretrained **ResNet50** (froze early layers, trained layer3 and layer4) with a custom regularized classifier head (dropout + batch norm), BCE loss, Adam and LR scheduling
 - **FastAPI** backend returning the prediction, confidence and class probabilities; **Next.js** frontend with drag-and-drop upload
 - Exported the model to **ONNX** for deployment
