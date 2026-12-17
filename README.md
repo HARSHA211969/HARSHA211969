@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,100:22d3ee&height=190&section=header&text=Guru%20Sai%20Harsha&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Data%20Science%20%26%20AI%20%40%20IIIT%20Dharwad%20%2727&descSize=18&descAlignY=58&animation=fadeIn" alt="Guru Sai Harsha banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,100:22d3ee&height=190&section=header&text=Guru%20Sai%20Harsha&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Data%20Science%20and%20AI%20-%20IIIT%20Dharwad%202027&descSize=18&descAlignY=58&animation=fadeIn" alt="Guru Sai Harsha banner" />
 </p>
 
 <p align="center">
