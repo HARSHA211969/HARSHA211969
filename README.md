@@ -15,6 +15,24 @@
 
 **Data Science & AI undergraduate at IIIT Dharwad (B.Tech, 2027)**, building RAG systems, AI agents and the evaluations that prove they work. Looking for AI / ML engineering internships (remote or Hyderabad).
 
+## 👋 About Me
+
+- 🔭 Currently building **AI agents with human-in-the-loop review** and the evals behind them
+- 🌱 Learning **system design, databases and networking** for production AI
+- 🧪 My rule: *if it isn't measured, it isn't done.* Every project ships with a golden test set and a benchmark table
+- 💬 Ask me about **RAG evaluation, text-to-SQL guardrails, LangGraph and MCP**
+- 📍 Hyderabad, India · ⚡ Fun fact: my expense agent reads my own bank SMS 😄
+
+## 🔁 How I Build
+
+| Step | What I do |
+|---|---|
+| 1️⃣ Contract | Define strict schemas (Pydantic) before writing any logic |
+| 2️⃣ Golden set | Hand-label a test set, plus a holdout I never tune on |
+| 3️⃣ Build | Rules first, LLM as fallback, humans for low-confidence cases |
+| 4️⃣ Measure | F1, hit@5, MRR, faithfulness, leakage tests |
+| 5️⃣ Ship | Docker, CI, live demo and an honest README with failure modes |
+
 ---
 
 ## 🚀 Featured Projects
@@ -67,7 +85,12 @@ Question answering over **46 RBI Master Directions (~2,900 pages)**, where each 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HARSHA211969&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=22d3ee" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=HARSHA211969&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=22d3ee&icon_color=22d3ee&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HARSHA211969&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=22d3ee" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=HARSHA211969&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" alt="Trophies" />
 </p>
 
 <p align="center">
