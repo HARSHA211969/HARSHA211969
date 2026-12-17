@@ -21,7 +21,7 @@
 - 🌱 Learning **system design, databases and networking** for production AI
 - 🧪 My rule: *if it isn't measured, it isn't done.* Every project ships with a golden test set and a benchmark table
 - 💬 Ask me about **RAG evaluation, text-to-SQL guardrails, LangGraph and MCP**
-- 📍 Hyderabad, India · ⚡ Fun fact: my expense agent reads my own bank SMS 😄
+- 📍 Hyderabad, India · 📫 gurusaiharsha30@gmail.com
 
 ## 🔁 How I Build
 
@@ -87,10 +87,6 @@ Question answering over **46 RBI Master Directions (~2,900 pages)**, where each 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=HARSHA211969&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=22d3ee&icon_color=22d3ee&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HARSHA211969&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=22d3ee" height="165" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=HARSHA211969&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" alt="Trophies" />
 </p>
 
 <p align="center">
