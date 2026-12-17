@@ -67,10 +67,6 @@ Question answering over **46 RBI Master Directions (~2,900 pages)**, where each 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=HARSHA211969&theme=tokyonight&hide_border=true&background=0a0c10&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee" alt="GitHub streak" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HARSHA211969&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=22d3ee" alt="Top languages" />
 </p>
 
