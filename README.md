@@ -1,10 +1,19 @@
-# Hi, I'm Guru Sai Harsha 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0c10,100:22d3ee&height=190&section=header&text=Guru%20Sai%20Harsha&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Data%20Science%20%26%20AI%20%40%20IIIT%20Dharwad%20%2727&descSize=18&descAlignY=58&animation=fadeIn" alt="Guru Sai Harsha banner" />
+</p>
 
-**Data Science & AI undergraduate at IIIT Dharwad (B.Tech, 2027)**, building RAG systems, AI agents and the evaluations that prove they work.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=620&lines=RAG+systems+with+measured+results;AI+agents+with+human-in-the-loop+review;Evaluation+harnesses+that+find+the+bugs" alt="Typing intro" />
+</p>
 
-🌐 **Portfolio:** [harsha211969.github.io](https://harsha211969.github.io)  
-🔍 **Currently looking for:** AI / ML engineering internships (remote or Hyderabad)  
-📫 **Reach me:** gurusaiharsha30@gmail.com · [LinkedIn](https://www.linkedin.com/in/guru-sai-harsha-akula-52151b2a1)
+<p align="center">
+  <a href="https://harsha211969.github.io"><img src="https://img.shields.io/badge/Portfolio-0a0c10?style=for-the-badge&logo=githubpages&logoColor=22d3ee" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/guru-sai-harsha-akula-52151b2a1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gurusaiharsha30@gmail.com"><img src="https://img.shields.io/badge/Email-22d3ee?style=for-the-badge&logo=gmail&logoColor=0a0c10" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20internships-16a34a?style=for-the-badge" alt="Open to AI/ML internships" />
+</p>
+
+**Data Science & AI undergraduate at IIIT Dharwad (B.Tech, 2027)**, building RAG systems, AI agents and the evaluations that prove they work. Looking for AI / ML engineering internships (remote or Hyderabad).
 
 ---
 
@@ -41,8 +50,14 @@ Question answering over **46 RBI Master Directions (~2,900 pages)**, where each 
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python · JavaScript / TypeScript · SQL · Java  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,react,fastapi,sqlite,docker,git,githubactions,pytorch,opencv&theme=dark" alt="Tech stack icons" />
+</p>
+
 **AI / LLM:** RAG · LangGraph · Agents & tool use · Text-to-SQL · LLM evaluation · MCP · Gemini / Groq / Ollama  
 **Retrieval:** Qdrant · BM25 + dense hybrid search · Cross-encoder reranking · Docling  
-**ML / DL:** PyTorch · Transfer learning · OpenCV · ONNX  
-**Backend & Tools:** FastAPI · React · Streamlit · SQLite · Docker · Git · GitHub Actions
+**ML / DL:** PyTorch · Transfer learning · OpenCV · ONNX
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:0a0c10&height=110&section=footer" alt="" />
+</p>
