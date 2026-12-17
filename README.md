@@ -71,10 +71,6 @@ Question answering over **46 RBI Master Directions (~2,900 pages)**, where each 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HARSHA211969&bg_color=0a0c10&color=e9edf3&line=22d3ee&point=ffffff&area=true&area_color=22d3ee&hide_border=true" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HARSHA211969&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0c10&title_color=22d3ee" alt="Top languages" />
 </p>
 
